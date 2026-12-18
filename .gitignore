@@ -1,0 +1,25 @@
+
+# STM32CubeIDE / Eclipse
+.metadata/
+.settings/
+.project
+.cproject
+.launches/
+
+# Build outputs
+Debug/
+Release/
+build/
+
+# Object and binary files
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
